@@ -513,7 +513,7 @@ export function drawEnd() {
     ctx.font = `44px ${DISPLAY}`
     ctx.fillStyle = i % 2 ? BLUE : RED
     ctx.fillText(l.label.toUpperCase(), 108, y + 44)
-    ctx.font = `700 28px ${TEXT}`
+    fitSize(ctx, l.href, (n) => `700 ${n}px ${TEXT}`, w - 160 - 56 - 160, 28)
     ctx.fillStyle = INK
     ctx.textAlign = 'right'
     ctx.fillText(l.href, w - 108, y + 42)
