@@ -1,6 +1,6 @@
 // Contenido del cómic: la historia de origen, un capítulo por página.
 //
-// PLANTILLA: todo lo que va entre [corchetes] es un hueco por rellenar.
+// Las viñetas `type` ocupan el sitio de las fotos hasta que haya imágenes.
 
 /**
  * Qué muestra una viñeta:
@@ -38,70 +38,73 @@ export type Chapter = {
 export const COMIC = {
   title: 'Jorge Vergel',
   issue: 'Nº 1 · Origen',
-  tagline: '[Una línea: qué haces, contado como el subtítulo de un cómic]',
+  tagline: 'Desarrollador full-stack: de un proyecto del colegio a apps que se usan a diario.',
 }
 
 export const CHAPTERS: Chapter[] = [
   {
     id: 'origen',
-    year: '[20XX]',
+    year: 'El colegio',
     title: 'El origen',
-    narration: '[Cómo empezó todo: la primera vez que programaste o lo que te enganchó.]',
-    bubble: '[Lo que pensaste ese día]',
+    narration:
+      'Quería hacer un proyecto para la materia de emprendimiento. Siempre me había interesado la tecnología, así que empecé a indagar más.',
+    bubble: '¡Quiero saber cómo se hace esto!',
     sfx: '¡THWIP!',
-    main: { kind: 'photo', content: '[Foto tuya de esa época, o tu primer ordenador]' },
+    main: { kind: 'type', content: 'Curiosidad' },
     small: [
-      { kind: 'type', content: '[20XX]' },
-      { kind: 'code', content: '[Tu primer código, p. ej. print("hola")]' },
+      { kind: 'type', content: 'Una tarea' },
+      { kind: 'type', content: 'Una idea' },
     ],
   },
   {
     id: 'primer-proyecto',
-    year: '[20XX]',
+    year: 'El colegio',
     title: 'Primer proyecto',
-    narration: '[El primer proyecto de verdad: para quién era y qué tenía que hacer.]',
-    bubble: '[Una frase del momento]',
+    narration: 'Así nació mi primera página web: un sitio para promocionar productos lácteos.',
+    bubble: '¡Mi primera página web!',
     sfx: '¡DEPLOY!',
-    main: { kind: 'photo', content: '[Captura del proyecto]' },
+    main: { kind: 'type', content: 'Lácteos' },
     small: [
       { kind: 'scene', content: 'Spiderman frente al portátil a las 3 de la mañana' },
-      { kind: 'type', content: '[Un dato real: usuarios, días, líneas…]' },
+      { kind: 'type', content: 'Página nº 1' },
     ],
   },
   {
     id: 'el-reto',
-    year: '[20XX]',
+    year: '2026',
     title: 'El reto',
-    narration: '[El problema más difícil que has resuelto y cómo saliste de él.]',
-    bubble: '[Lo que dijiste cuando por fin funcionó]',
+    narration:
+      'Una app de cartera con una base de datos enorme. Mi reto: que la información de cada usuario cargara en menos tiempo.',
+    bubble: '¡Ahora sí carga rápido!',
     sfx: '¡KRAK!',
-    main: { kind: 'scene', content: 'Spiderman colgado boca abajo de un «Error 500»' },
+    main: { kind: 'scene', content: 'Spiderman colgado boca abajo de un «Cargando…»' },
     small: [
-      { kind: 'photo', content: '[Captura del proyecto o del error]' },
-      { kind: 'code', content: '[El commit que lo arregló]' },
+      { kind: 'type', content: '+ Datos' },
+      { kind: 'type', content: '− Espera' },
     ],
   },
   {
     id: 'hoy',
-    year: '[Hoy]',
+    year: '2026',
     title: 'Hoy',
-    narration: '[Dónde estás ahora, qué construyes y con qué tecnologías.]',
-    bubble: '[Qué te gustaría construir después]',
+    narration:
+      'Termino Ingeniería de Sistemas y desarrollo un sistema de compras con Laravel y Vue. Con un compañero creé PairSync, que tiene un tutor de IA.',
+    bubble: 'Siempre aprendiendo algo nuevo.',
     sfx: '¡BAM!',
-    main: { kind: 'photo', content: '[Foto actual, o tu escritorio de trabajo]' },
+    main: { kind: 'type', content: 'Full-stack' },
     small: [
-      { kind: 'type', content: '[Tu stack en 3 palabras]' },
-      { kind: 'photo', content: '[Captura de tu proyecto más reciente]' },
+      { kind: 'type', content: 'Laravel · Vue · React' },
+      { kind: 'type', content: 'PairSync' },
     ],
   },
 ]
 
 /** Contacto: va en la última página, la de «¿Continuará…?». */
 export const CONTACT = {
-  invite: '[Una frase para invitar a escribirte]',
+  invite: '¿Tienes un proyecto o una vacante? Escríbeme y hacemos el próximo capítulo.',
   links: [
-    { label: 'Correo', href: '[tu correo]' },
-    { label: 'GitHub', href: '[github.com/usuario]' },
-    { label: 'LinkedIn', href: '[linkedin.com/in/usuario]' },
+    { label: 'Correo', href: 'jorgeisaacvergelgarcia@gmail.com' },
+    { label: 'GitHub', href: 'github.com/jorgev898' },
+    { label: 'LinkedIn', href: '/in/jorge-isaac-vergel-garcía-590247346' },
   ],
 }
